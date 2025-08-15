@@ -22,7 +22,6 @@ export default function App() {
     if (!file || !vref.current || !rect) return;
     setBusy(true); setOutUrl(null);
     try {
-      // map canvas rect to real pixels
       const vw = vref.current.videoWidth, vh = vref.current.videoHeight;
       const cw = vref.current.clientWidth, ch = vref.current.clientHeight;
       const scaleX = vw / cw, scaleY = vh / ch;
@@ -30,7 +29,7 @@ export default function App() {
       const s = start.trim() === '' ? undefined : Math.max(0, Number(start));
       const e = end.trim() === '' ? undefined : Math.max(0, Number(end));
       const blob = await processVideo(file, R, mode, { start: s, end: e });
-      const url = URL.createObjectURL(blob); setOutUrl(url);
+      setOutUrl(URL.createObjectURL(blob));
     } catch (err:any) { alert('处理失败：' + err.message); }
     finally { setBusy(false); }
   }
