@@ -59,10 +59,10 @@ export default function App() {
           </div>
 
           <div className="flex items-center gap-3">
-            <label className="text-sm flex items-center gap-2">
+            <label className="text-sm flex items中心 gap-2">
               <input type="radio" checked={mode==='blur'} onChange={()=>setMode('blur')} /> 模糊
             </label>
-            <label className="text-sm flex items-center gap-2">
+            <label className="text-sm flex items中心 gap-2">
               <input type="radio" checked={mode==='pixel'} onChange={()=>setMode('pixel')} /> 像素化
             </label>
           </div>
