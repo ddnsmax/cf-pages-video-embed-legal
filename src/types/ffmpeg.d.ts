@@ -1,4 +1,7 @@
 declare module '@ffmpeg/ffmpeg' {
-  export function createFFmpeg(options?: any): any;
-  export function fetchFile(file: any): any;
+  const createFFmpeg: any;
+  const fetchFile: any;
+  export { createFFmpeg, fetchFile };
+  const _default: any;
+  export default _default;
 }
