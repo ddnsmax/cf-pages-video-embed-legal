@@ -11,9 +11,7 @@
     "strict": true,
     "skipLibCheck": true,
     "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "baseUrl": ".",
-    "paths": {}
+    "forceConsistentCasingInFileNames": true
   },
   "include": [
     "src"

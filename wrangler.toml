@@ -1,7 +1,6 @@
-name = "cf-no-watermark"
+name = "cf-video-sanitize"
 main = "worker.js"
 compatibility_date = "2024-06-10"
 
 assets = { directory = "./dist" }
-
 pages_build_output_dir = "dist"

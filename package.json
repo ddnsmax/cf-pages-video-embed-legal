@@ -1,6 +1,6 @@
 {
-  "name": "cf-no-watermark",
-  "version": "1.2.1",
+  "name": "cf-video-sanitize",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {

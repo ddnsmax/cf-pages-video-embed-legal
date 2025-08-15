@@ -1,10 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
-
-const rootEl = document.getElementById('root');
-if (!rootEl) throw new Error('Missing #root element');
-
-createRoot(rootEl).render(
-  React.createElement(React.StrictMode, null, React.createElement(App))
-);
+const el = document.getElementById('root');
+if (!el) throw new Error('missing #root');
+createRoot(el).render(React.createElement(React.StrictMode, null, React.createElement(App)));
